@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Ilustrasi ikan di kolam">
+  <rect width="320" height="240" fill="#4D8DBA"/>
+  <rect y="150" width="320" height="90" fill="#086288"/>
+  <circle cx="60" cy="60" r="6" fill="#97D7FF" opacity=".7"/>
+  <circle cx="75" cy="40" r="4" fill="#97D7FF" opacity=".7"/>
+  <circle cx="250" cy="70" r="5" fill="#97D7FF" opacity=".7"/>
+  <path d="M80 120c30-35 110-35 140 0-30 35-110 35-140 0z" fill="#64748B"/>
+  <path d="M215 120l45-30v60z" fill="#64748B"/>
+  <path d="M120 98l20-18 15 18z" fill="#475569"/>
+  <circle cx="105" cy="115" r="5" fill="#0F172A"/>
+  <path d="M82 125c-12 6-22 14-28 22M84 128c-8 10-12 20-14 30" stroke="#0F172A" stroke-width="2" fill="none"/>
+  <circle cx="170" cy="112" r="4" fill="#FFFFFF"/>
+  <circle cx="180" cy="126" r="3" fill="#FFFFFF"/>
+  <path d="M20 200q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0" stroke="#97D7FF" stroke-width="3" fill="none" opacity=".6"/>
+</svg>

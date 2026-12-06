@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>Maskot SAGARA</title>
+<style>
+body{margin:0;font-family:Inter,Arial,sans-serif;background:#F8FAFC;color:#0F172A}
+.wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;padding:32px}
+.kartu{width:260px;background:#fff;border:1px solid #E2E8F0;border-radius:24px;padding:20px;text-align:center}
+.kartu p{margin:8px 0 0;font-weight:700;color:#086288}.kartu small{color:#64748B}
+svg{width:200px;height:170px;overflow:visible}
+/* animasi */
+.ikan{animation:apung 3s ease-in-out infinite;transform-origin:center}
+.ekor{animation:kibas .6s ease-in-out infinite alternate;transform-origin:150px 80px}
+.mata{animation:kedip 4s infinite;transform-origin:center;transform-box:fill-box}
+.gel{animation:naik 3s ease-in infinite;opacity:0}
+.gel.b{animation-delay:1s}.gel.c{animation-delay:2s}
+.lompat{animation:lompat 1s ease-in-out infinite}
+.konfeti{animation:jatuh 1.6s linear infinite}
+.miring{animation:miring 2.4s ease-in-out infinite;transform-origin:center}
+@keyframes apung{50%{transform:translateY(-8px)}}
+@keyframes kibas{to{transform:rotate(14deg)}}
+@keyframes kedip{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes naik{0%{opacity:0;transform:translateY(0)}20%{opacity:.9}100%{opacity:0;transform:translateY(-60px)}}
+@keyframes lompat{50%{transform:translateY(-16px) rotate(-6deg)}}
+@keyframes jatuh{from{transform:translateY(-20px)}to{transform:translateY(40px);opacity:0}}
+@keyframes miring{50%{transform:rotate(-8deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<h2 style="text-align:center;margin-top:28px">Draf maskot SAGARA: "Sagi"</h2>
+<div class="wrap">
+
+</div>
+
+<h2 style="text-align:center;margin-top:40px">Ilustrasi landing page (hero)</h2>
+<p style="text-align:center;color:#64748B;margin-top:-6px">Untuk sisi kanan hero di atas latar biru #086288. Sagi menyapa dari dalam akuarium.</p>
+<div style="display:flex;justify-content:center;padding:0 24px 48px">
+<div style="background:#086288;border-radius:28px;padding:40px;width:620px">
+<svg id="hero" viewBox="0 0 560 440" style="width:100%;height:auto" role="img" aria-label="Sagi si ikan menyapa dari dalam akuarium">
+  <defs>
+    <linearGradient id="air" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#97D7FF"/><stop offset="1" stop-color="#4D8DBA"/></linearGradient>
+    <clipPath id="kaca"><rect x="20" y="40" width="520" height="360" rx="36"/></clipPath>
+  </defs>
+  <!-- akuarium -->
+  <rect x="20" y="40" width="520" height="360" rx="36" fill="url(#air)"/>
+  <g clip-path="url(#kaca)">
+    <path class="riak" d="M0 78 q35 -12 70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 V40 H0Z" fill="#E6F6FF" opacity=".55"/>
+    <g opacity=".14" fill="#FFFFFF"><path d="M90 40 L130 40 L210 400 L160 400Z"/><path d="M330 40 L360 40 L440 400 L400 400Z"/></g>
+    <!-- pasir -->
+    <path d="M0 360 q90 -26 180 0 t180 0 t200 0 V420 H0Z" fill="#FFEFC4"/>
+    <g fill="#E8D9A8"><circle cx="120" cy="378" r="4"/><circle cx="300" cy="384" r="3"/><circle cx="450" cy="376" r="4"/></g>
+    <!-- tanaman -->
+    <g class="goyang" style="transform-origin:70px 370px"><path d="M70 370 C50 320 92 290 70 230" stroke="#15803D" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M90 372 C112 330 80 300 104 260" stroke="#22A05A" stroke-width="10" fill="none" stroke-linecap="round"/></g>
+    <g class="goyang b" style="transform-origin:490px 370px"><path d="M490 370 C470 330 510 300 488 250" stroke="#15803D" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M468 372 C450 340 476 318 460 288" stroke="#22A05A" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+    <!-- batu & bintang laut -->
+    <ellipse cx="400" cy="366" rx="40" ry="18" fill="#64748B"/><ellipse cx="430" cy="372" rx="24" ry="12" fill="#94A3B8"/>
+    <path d="M200 370l6-12 6 12 13 2-10 8 3 12-12-6-12 6 3-12-10-8z" fill="#F59E0B"/>
+    <!-- teman kecil -->
+    <g class="renang"><g transform="translate(150 130) scale(.55)"><path d="M70 40 L96 22 Q90 40 96 58 Z" fill="#F59E0B"/><ellipse cx="40" cy="40" rx="34" ry="24" fill="#FFEFC4"/><circle cx="24" cy="36" r="5" fill="#0F172A"/></g></g>
+    <g class="renang b"><g transform="translate(420 180) scale(-.45 .45)"><path d="M70 40 L96 22 Q90 40 96 58 Z" fill="#086288"/><ellipse cx="40" cy="40" rx="34" ry="24" fill="#E6F6FF"/><circle cx="24" cy="36" r="5" fill="#0F172A"/></g></g>
+    <!-- gelembung -->
+    <g fill="none" stroke="#FFFFFF" stroke-width="3">
+      <circle class="gel" cx="190" cy="300" r="8"/><circle class="gel b" cx="210" cy="320" r="5"/><circle class="gel c" cx="380" cy="300" r="7"/><circle class="gel b" cx="360" cy="330" r="4"/>
+    </g>
+    <!-- Sagi -->
+    <g transform="translate(176 150) scale(1.25)"><g class="ikan" id="sagiHero"></g></g>
+  </g>
+  <rect x="20" y="40" width="520" height="360" rx="36" fill="none" stroke="#E6F6FF" stroke-width="8" opacity=".7"/>
+  <!-- balon kata -->
+  <g class="muncul">
+    <rect x="350" y="6" width="190" height="56" rx="18" fill="#FFFFFF"/>
+    <path d="M384 60 l-8 20 22 -20z" fill="#FFFFFF"/>
+    <text x="445" y="42" text-anchor="middle" font-size="22" font-weight="800" fill="#086288" font-family="Inter,Arial,sans-serif">Halo, aku Sagi!</text>
+  </g>
+</svg>
+</div></div>
+<style>
+#sagiHero ellipse:first-of-type,#sagiHero .ekor path,#sagiHero > path:first-of-type{stroke:#086288;stroke-width:3.5;stroke-linejoin:round}
+.goyang{animation:goyang 3s ease-in-out infinite}.goyang.b{animation-delay:1.2s}
+.renang{animation:renang 6s ease-in-out infinite}.renang.b{animation-delay:2s;animation-duration:7s}
+.riak{animation:riak 4s linear infinite}
+.muncul{animation:muncul 3s ease-in-out infinite;transform-origin:445px 40px}
+@keyframes goyang{50%{transform:rotate(5deg)}}
+@keyframes renang{50%{transform:translate(24px,-10px)}}
+@keyframes riak{to{transform:translateX(-140px)}}
+@keyframes muncul{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+</style>
+<script>
+const badan=`
+  <g class="ekor"><path d="M138 80 Q160 52 182 46 Q172 80 182 114 Q160 108 138 80 Z" fill="#4D8DBA"/></g>
+  <path d="M68 40 Q92 6 120 40 Z" fill="#4D8DBA"/>
+  <ellipse cx="88" cy="80" rx="62" ry="48" fill="#97D7FF"/>
+  <ellipse cx="84" cy="100" rx="42" ry="22" fill="#E6F6FF"/>
+  <path d="M96 92 q16 4 22 20 q-18 0 -22 -20z" fill="#4D8DBA" opacity=".9"/>
+  <circle cx="48" cy="92" r="8" fill="#F9A8B8" opacity=".75"/>
+  <path d="M112 60 q6 6 0 12 M122 60 q6 6 0 12" stroke="#4D8DBA" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/>`;
+const muka={
+ senang:`<g class="mata"><circle cx="62" cy="70" r="11" fill="#0F172A"/><circle cx="66" cy="66" r="4" fill="#fff"/><circle cx="58" cy="74" r="1.8" fill="#fff"/></g><path d="M40 86 q8 9 16 0" stroke="#0F172A" stroke-width="3" fill="none" stroke-linecap="round"/>`,
+ tutup:`<path d="M54 70 q8 -8 16 0" stroke="#0F172A" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M42 84 q10 12 20 0" fill="#0F172A"/>`,
+ bingung:`<g class="mata"><circle cx="62" cy="70" r="11" fill="#0F172A"/><circle cx="66" cy="66" r="4" fill="#fff"/></g><path d="M40 90 q8 -5 16 0" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>`
+};
+const tambah={
+ menyapa:`<text x="128" y="34" font-size="26" class="miring">👋</text>`,
+ mencatat:`<g transform="translate(20 108)"><rect width="46" height="56" rx="6" fill="#FFEFC4" stroke="#086288" stroke-width="3"/><path d="M10 16h26M10 28h26M10 40h16" stroke="#086288" stroke-width="3" stroke-linecap="round"/></g>`,
+ bingung:`<text x="122" y="30" font-size="34" font-weight="800" fill="#F59E0B">?</text>`,
+ merayakan:`<g class="konfeti"><rect x="20" y="0" width="8" height="8" fill="#F59E0B" transform="rotate(20 24 4)"/><rect x="150" y="10" width="8" height="8" fill="#15803D"/><circle cx="110" cy="0" r="4" fill="#DC2626"/><rect x="60" y="-6" width="7" height="7" fill="#086288"/></g><path d="M72 30 L88 -4 L104 30 Z" fill="#F59E0B"/><circle cx="88" cy="-6" r="5" fill="#DC2626"/>`
+};
+const daftar=[
+ ['menyapa','senang','Menyapa','Landing page & onboarding',''],
+ ['mencatat','senang','Mencatat','Halaman kosong: belum ada wadah','miring'],
+ ['bingung','bingung','Bingung','Error / data gagal dimuat',''],
+ ['merayakan','tutup','Merayakan','Wadah pertama berhasil dibuat','lompat']
+];
+document.querySelector('.wrap').style.flexWrap='nowrap';const wrap=document.querySelector('.wrap');
+for(const [k,m,j,ket,ex] of daftar){
+ wrap.insertAdjacentHTML('beforeend',`<div class="kartu"><svg viewBox="0 0 190 170" role="img" aria-label="Maskot ikan ${j}">
+ <circle class="gel" cx="40" cy="40" r="5" fill="none" stroke="#4D8DBA" stroke-width="2"/>
+ <circle class="gel b" cx="30" cy="50" r="3" fill="none" stroke="#4D8DBA" stroke-width="2"/>
+ <circle class="gel c" cx="48" cy="56" r="4" fill="none" stroke="#4D8DBA" stroke-width="2"/>
+ <g class="ikan"><g class="${ex}">${badan}${muka[m]}${tambah[k]}</g></g></svg><p>${j}</p><small>${ket}</small></div>`);
+}
+
+document.getElementById('sagiHero').innerHTML=badan+muka.senang+'<text x="2" y="40" font-size="26" class="miring">👋</text>';
+</script></body></html>

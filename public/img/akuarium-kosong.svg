@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Ilustrasi akuarium kosong">
+  <rect x="20" y="30" width="160" height="100" rx="10" fill="#E0F2FE" stroke="#086288" stroke-width="4"/>
+  <rect x="24" y="60" width="152" height="66" rx="6" fill="#97D7FF"/>
+  <path d="M24 60q19-8 38 0t38 0 38 0 38 0" fill="none" stroke="#4D8DBA" stroke-width="3"/>
+  <path d="M50 126c0-20 6-30 10-40M60 126c0-14-2-22-8-30" stroke="#15803D" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M150 126c0-18-4-26-8-34" stroke="#15803D" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="110" cy="90" r="4" fill="#FFFFFF"/>
+  <circle cx="118" cy="76" r="3" fill="#FFFFFF"/>
+  <rect x="14" y="128" width="172" height="10" rx="4" fill="#086288"/>
+</svg>
